@@ -10,6 +10,16 @@ This project focuses on analyzing ride-sharing data to understand booking patter
 - Analyze revenue and ride performance.
 - Generate meaningful business insights.
 
+# Project Structure
+
+data/ – Cleaned dataset
+
+sql/ – SQL queries
+
+dashboard/ – Power BI dashboard and screenshots
+
+documentation/ – Business questions, findings, executive summary, assumptions and limitations
+
 ## Tools & Technologies
 - SQL
 - Excel
